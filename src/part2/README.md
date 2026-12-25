@@ -1,1 +1,0 @@
-# Part II — First Harmony

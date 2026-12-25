@@ -5,3 +5,5 @@ chance to improve the experience for everyone. Please
 [create a ticket](https://github.com/cnbbooks/open-tone-harmony/issues/new) in the
 Github issue tracker. Be sure to give a full description so that we can best
 help you!
+
+[Built with mdBook](https://github.com/rust-lang/mdBook/)

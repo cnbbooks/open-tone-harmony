@@ -1,4 +1,4 @@
-[![][cover]][cover-large]
+[![Open Tone Harmony by Duncan McGreggor][cover]][cover-large]
 
 [//]: ---Named-Links---
 
